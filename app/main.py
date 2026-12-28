@@ -7,7 +7,7 @@ Streamlit application for PDF-based question answering.
 import streamlit as st
 
 from app.ingestion import load_pdf, chunk_documents
-from app.embeddings import create_vector_store
+from app.embedding import create_vector_store
 from app.retriever import retrieve_documents
 from app.generator import generate_answer
 

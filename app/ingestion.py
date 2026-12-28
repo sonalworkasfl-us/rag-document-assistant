@@ -16,14 +16,15 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 # Logging Configuration
 # --------------------------------------------------
 
-logger = logging.getLogger(_name_)
+logger = logging.getLogger(__name__)
 
 
 # --------------------------------------------------
 # PDF Loading
 # --------------------------------------------------
 
-def load_pdf(uploaded_file) -> list"""
+def load_pdf(uploaded_file) -> list[Document]:
+    """
     Extract text from a Streamlit-uploaded PDF.
 
     Args:
@@ -98,7 +99,8 @@ def chunk_documents(
     documents: list[Document],
     chunk_size: int = 1000,
     chunk_overlap: int = 200
-) -> list"""
+) -> list[Document]:
+    """
     Split documents into smaller overlapping chunks.
 
     Args:
