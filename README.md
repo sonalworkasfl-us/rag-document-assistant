@@ -4,12 +4,19 @@
 
 **An AI-powered PDF Question-Answering assistant built with Retrieval-Augmented Generation (RAG) for accurate, source-cited answers.**
 
-[![Python](https://shields.io)](https://python.org)
-[![Streamlit](https://shields.io)](https://streamlit.io)
-[![LangChain](https://shields.io)](https://langchain.com)
-[![Google Gemini](https://shields.io)](https://google.com)
-[![FAISS](https://shields.io)](https://github.com)
-
+<a href="https://python.org">
+  <img src="./assets/python.svg" alt="Python" width="40" height="40">
+</a>
+<a href="https://langchain.com">
+  <img src="./assets/langchain.svg" alt="LangChain" width="40" height="40">
+</a>
+<a href="https://google.com">
+  <img src="./assets/googlegemini.svg" alt="Google Gemini" width="40" height="40">
+</a>
+<a href="https://streamlit.io">
+  <img src="./assets/streamlit.svg" alt="Streamlit IO" width="40" height="40">
+</a>
+| FAISS Vector Store
 </div>
 
 ---
